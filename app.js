@@ -46,7 +46,8 @@ fetch('./data/public.json').then(r => { if (!r.ok) throw Error(r.status); return
   const cost = difference('cost_usd');
   el('cost-delta').textContent = cost == null ? '—' : `${cost > 0 ? '+' : ''}${money(cost)}`;
   const overhead = days.reduce((sum,d) => sum + (d.evaluation_overhead?.cost_usd || 0), 0);
-  el('evaluation-overhead').textContent = overhead ? `Évaluation indépendante commune : ${money(overhead)} estimés, exclus des écarts entre bras.` : 'Coût de l’évaluation indépendante : en attente.';
+  const rescue = days.reduce((sum,d) => sum + (d.rescue_overhead?.cost_usd || 0), 0);
+  el('evaluation-overhead').textContent = overhead || rescue ? `Évaluation commune : ${money(overhead)} ; rattrapage : ${money(rescue)} estimés. Exclus des écarts entre bras.` : 'Coût de l’évaluation indépendante : en attente.';
   el('updated').textContent = `Mis à jour le ${data.updated_at || '—'}`;
   if (days.length) el('rows').innerHTML = days.flatMap(d => ['roster','direct'].map(arm => {
     const m=d[arm] || {};

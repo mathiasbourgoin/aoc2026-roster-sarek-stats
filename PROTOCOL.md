@@ -26,6 +26,8 @@ Calcul coût : `(input_tokens - cached_input_tokens) × prix_entrée + cached_in
 
 Un évaluateur commun, après gel des deux branches, vérifie : compilation reproductible; exemple officiel; entrée personnelle si disponible; cas limites construits indépendamment; réponse correcte pour chaque partie; robustesse; lisibilité; maintien de l'usage de Sarek. Il ne corrige pas les branches avant de noter. La qualité est publiée en dimensions et en défauts observés, sans score subjectif unique comme verdict.
 
+Si aucune des deux implémentations ne passe la compilation, l'exemple et les cas synthétiques de l'évaluateur pour les parties accessibles, une troisième session neuve peut produire une solution de rattrapage après gel et notation des deux bras. Elle peut lire les deux tentatives. Ses temps, tokens et coûts sont publiés à part et ne changent pas les mesures des bras. Un succès sur les données publiques ne prouve pas la bonne réponse à l'entrée personnelle ni à une partie verrouillée.
+
 La difficulté est notée après lecture de l'énoncé et avant les résultats : taille de l'espace de recherche, sophistication algorithmique, complexité d'entrée, exigences Sarek; niveau ordinal 1–5 avec justification. Elle est identique pour les deux bras.
 
 ## Analyse
