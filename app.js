@@ -3,6 +3,7 @@ const money = x => x == null ? '—' : `${x.toFixed(3)} $`;
 const val = (x, unit='') => x == null ? '—' : `${fmt.format(x)}${unit}`;
 const delta = (x, unit='') => x == null ? '—' : `${x > 0 ? '+' : ''}${val(x, unit)}`;
 const el = id => document.getElementById(id);
+const escapeHtml = x => String(x).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 function chart(days, metric) {
   const complete = days.filter(d => d.roster?.[metric] != null && d.direct?.[metric] != null);
@@ -44,10 +45,12 @@ fetch('./data/public.json').then(r => { if (!r.ok) throw Error(r.status); return
   el('token-delta').textContent = delta(difference('total_tokens'));
   const cost = difference('cost_usd');
   el('cost-delta').textContent = cost == null ? '—' : `${cost > 0 ? '+' : ''}${money(cost)}`;
+  const overhead = days.reduce((sum,d) => sum + (d.evaluation_overhead?.cost_usd || 0), 0);
+  el('evaluation-overhead').textContent = overhead ? `Évaluation indépendante commune : ${money(overhead)} estimés, exclus des écarts entre bras.` : 'Coût de l’évaluation indépendante : en attente.';
   el('updated').textContent = `Mis à jour le ${data.updated_at || '—'}`;
   if (days.length) el('rows').innerHTML = days.flatMap(d => ['roster','direct'].map(arm => {
     const m=d[arm] || {};
-    return `<tr><td><a href="https://adventofcode.com/2026/day/${d.day}">J${d.day} ↗</a></td><td>${d.difficulty ?? '—'}/5</td><td><span class="tag ${arm}">${arm === 'roster' ? 'Roster' : 'Direct'}</span></td><td>${val(m.wall_seconds,' s')}</td><td>${val(m.total_tokens)}</td><td>${money(m.cost_usd)}</td><td>${m.quality || 'En attente'}</td><td>${m.sarek || '—'}</td></tr>`;
+    return `<tr><td><a href="https://adventofcode.com/2026/day/${d.day}">J${d.day} ↗</a></td><td>${d.difficulty ?? '—'}/5</td><td><span class="tag ${arm}">${arm === 'roster' ? 'Roster' : 'Direct'}</span></td><td>${val(m.wall_seconds,' s')}</td><td>${val(m.total_tokens)}</td><td>${money(m.cost_usd)}</td><td>${escapeHtml(m.quality || 'En attente')}</td><td>${escapeHtml(m.sarek || '—')}</td></tr>`;
   })).join('');
   chart(days, el('metric').value);
   el('metric').addEventListener('change', () => chart(days, el('metric').value));
