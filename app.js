@@ -39,7 +39,7 @@ fetch('./data/public.json').then(r => { if (!r.ok) throw Error(r.status); return
   const days = data.days || [];
   const paired = days.filter(d => d.roster && d.direct);
   el('days-count').textContent = val(paired.length);
-  const sum = (arm, key) => paired.every(d => d[arm][key] != null) ? paired.reduce((s,d) => s+d[arm][key],0) : null;
+  const sum = (arm, key) => paired.length > 0 && paired.every(d => d[arm][key] != null) ? paired.reduce((s,d) => s+d[arm][key],0) : null;
   const difference = key => { const r=sum('roster',key), n=sum('direct',key); return r==null || n==null ? null : r-n; };
   el('time-delta').textContent = delta(difference('wall_seconds'),' s');
   el('token-delta').textContent = delta(difference('total_tokens'));
