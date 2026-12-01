@@ -2,6 +2,23 @@
   "schema_version": 1,
   "updated_at": "2026-12-01",
   "days": [
-    {"day": 1, "difficulty": 1, "roster": null, "direct": null}
+    {
+      "day": 1,
+      "difficulty": 1,
+      "roster": {
+        "wall_seconds": 1114,
+        "input_tokens": 13694107,
+        "cached_input_tokens": 13585920,
+        "output_tokens": 31086,
+        "total_tokens": 13725193,
+        "cost_usd": 3.244418,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 103,
+        "quality": "En attente de revue",
+        "sarek": "À vérifier"
+      },
+      "direct": null
+    }
   ]
 }
