@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AoC 2026 · Roster × Sarek</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">ADVENT OF CODE 2026 · ÉTUDE APPARIÉE</p>
+      <h1>Roster aide-t-il quand les problèmes se compliquent&nbsp;?</h1>
+      <p>Deux sessions neuves par jour. Même problème, même modèle et même Sarek. Une seule différence&nbsp;: le workflow Roster.</p>
+      <nav><a href="https://adventofcode.com/2026">Problèmes officiels ↗</a><a href="https://github.com/mathiasbourgoin/aoc2026-roster-sarek-stats/blob/main/PROTOCOL.md">Protocole ↗</a></nav>
+    </header>
+    <section class="cards" aria-label="Synthèse">
+      <article><span>Jours comparés</span><strong id="days-count">—</strong></article>
+      <article><span>Écart cumulé de temps</span><strong id="time-delta">—</strong><small>Roster − direct</small></article>
+      <article><span>Écart cumulé de tokens</span><strong id="token-delta">—</strong><small>Roster − direct</small></article>
+      <article><span>Écart cumulé de coût</span><strong id="cost-delta">—</strong><small>Roster − direct</small></article>
+    </section>
+    <section class="panel">
+      <div class="section-head"><div><p class="eyebrow">ÉVOLUTION</p><h2>Coût cumulé</h2></div><div class="legend"><span class="swatch roster"></span>Roster <span class="swatch direct"></span>Direct</div></div>
+      <div id="chart" class="chart" role="img" aria-label="Coût cumulé par jour"></div>
+    </section>
+    <section class="panel">
+      <div class="section-head"><div><p class="eyebrow">DÉTAIL</p><h2>Comparaison jour par jour</h2></div><span id="updated"></span></div>
+      <div class="table-wrap"><table><thead><tr><th>Jour</th><th>Difficulté</th><th>Bras</th><th>Temps</th><th>Tokens</th><th>Coût</th><th>Qualité</th><th>Sarek</th></tr></thead><tbody id="rows"><tr><td colspan="8">Mesures en préparation.</td></tr></tbody></table></div>
+    </section>
+    <footer>Les coûts estimés dépendent des tarifs du modèle et du cache. Les entrées personnelles et les traces brutes ne sont jamais publiées. <a href="https://adventofcode.com/about">À propos d’Advent of Code ↗</a></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+# Protocole expérimental v1 — figé avant le jour 1
+
+## Question
+
+Roster améliore-t-il la qualité des solutions Sarek assez pour amortir son coût initial, en particulier quand les problèmes deviennent plus difficiles ?
+
+## Appariement et indépendance
+
+- Deux sessions **neuves** par jour, même modèle et même version de Sarek, même machine, même plafond de temps et même énoncé officiel. Un seul facteur assigné : Roster activé ou interdit.
+- Contextes, répertoires de travail et historiques distincts. Aucune conversation, lecture de la solution sœur ni réutilisation d'agent d'un jour à l'autre. Les agents peuvent lire les documentations de Roster et Sarek et le même énoncé officiel.
+- Ordre de lancement alterné selon la parité du jour. Le temps mur peut être affecté par la charge machine; relever la charge et préférer le temps actif quand disponible.
+- Chaque agent traite les parties disponibles au lancement. Si la partie 2 est verrouillée, la même nouvelle session par bras est lancée après déverrouillage; son coût s'ajoute au jour.
+- L'usage de Sarek porte sur le calcul substantiel. Lecture d'entrée et affichage peuvent rester sur l'hôte. Relever les calculs déplacés dans un kernel, le backend et les transferts. Un kernel décoratif ne compte pas comme usage réel.
+- Roster suit ses phases et produit ses artefacts dans son bras. Le bras direct est libre de ses méthodes de développement, sans lire ou invoquer Roster.
+
+## Mesures brutes
+
+Pour chaque session : horodatage début/fin UTC; temps mur en secondes; `input_tokens`, `cached_input_tokens`, `output_tokens` rapportés par le runtime; modèle et tarif daté; coût USD estimé; nombre d'appels/outils; versions Git de Roster/Sarek; backend Sarek et matériel; statut de compilation; statut des tests; réponse sur entrée personnelle si disponible; commits; nombre de lignes source et de tests; révisions et défauts constatés. Les traces JSONL sont privées et ignorées par Git. Une absence de données est `null`, jamais zéro.
+
+Calcul coût : `(input_tokens - cached_input_tokens) × prix_entrée + cached_input_tokens × prix_cache + output_tokens × prix_sortie`, par million de tokens. Archiver la source tarifaire et sa date; afficher séparément le coût des outils externes ou de machine si connu. Le coût total inclut toutes les sessions d'un bras, notamment les phases Roster et les corrections.
+
+## Évaluation
+
+Un évaluateur commun, après gel des deux branches, vérifie : compilation reproductible; exemple officiel; entrée personnelle si disponible; cas limites construits indépendamment; réponse correcte pour chaque partie; robustesse; lisibilité; maintien de l'usage de Sarek. Il ne corrige pas les branches avant de noter. La qualité est publiée en dimensions et en défauts observés, sans score subjectif unique comme verdict.
+
+La difficulté est notée après lecture de l'énoncé et avant les résultats : taille de l'espace de recherche, sophistication algorithmique, complexité d'entrée, exigences Sarek; niveau ordinal 1–5 avec justification. Elle est identique pour les deux bras.
+
+## Analyse
+
+Publier par jour les différences appariées `Roster - direct` pour temps, tokens, coût et défauts. Publier les cumuls depuis le jour 1 et le premier jour où un éventuel gain de qualité et/ou de coût compense le surcoût des jours précédents. Montrer les valeurs manquantes et l'incertitude; ne pas prétendre à une causalité forte sur une seule paire par jour. Pour comparer à difficulté croissante, regarder les paires par niveau de difficulté et les tendances, sans confondre jour et difficulté.
+
+## Confidentialité et intégrité
+
+Ne pas commiter les entrées, cookies, jetons, énoncés, traces privées ou prompts contenant des données personnelles. Le dépôt GitHub est privé; GitHub Pages reste une publication accessible au public. `data/public.json` est l'unique source de mesures du site. Toute valeur est accompagnée d'un statut (`mesuré`, `estimé`, `indisponible`).
