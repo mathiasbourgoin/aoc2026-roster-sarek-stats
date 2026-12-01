@@ -6,19 +6,60 @@
       "day": 1,
       "difficulty": 1,
       "roster": {
-        "wall_seconds": 1114,
-        "input_tokens": 13694107,
-        "cached_input_tokens": 13585920,
-        "output_tokens": 31086,
-        "total_tokens": 13725193,
-        "cost_usd": 3.244418,
+        "wall_seconds": 1907,
+        "input_tokens": 20188460,
+        "cached_input_tokens": 20008960,
+        "output_tokens": 59599,
+        "total_tokens": 20248059,
+        "cost_usd": 4.956782,
         "cost_status": "estimé",
         "model": "gpt-6-sol",
-        "tool_calls": 103,
-        "quality": "En attente de revue",
-        "sarek": "À vérifier"
+        "tool_calls": 193,
+        "quality": "Correcte ; GO final",
+        "sarek": "Kernel de fréquences exécuté sur Native CPU",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "aoc_go": true,
+        "build": "pass",
+        "public_example": "pass",
+        "synthetic_cases": "pass",
+        "aoc_validation": "pass",
+        "defects": [
+          "Départage des égalités non défini par l’énoncé.",
+          "IDs limités aux entiers signés de 32 bits."
+        ]
       },
-      "direct": null
+      "direct": {
+        "wall_seconds": 364,
+        "input_tokens": 1563494,
+        "cached_input_tokens": 1515008,
+        "output_tokens": 15352,
+        "total_tokens": 1578846,
+        "cost_usd": 0.553494,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 48,
+        "quality": "Correcte ; GO final",
+        "sarek": "Kernel de fréquences exécuté sur Native CPU",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "aoc_go": true,
+        "build": "pass",
+        "public_example": "pass",
+        "synthetic_cases": "pass",
+        "aoc_validation": "pass",
+        "defects": [
+          "Départage des égalités non défini par l’énoncé.",
+          "IDs limités aux entiers signés de 32 bits.",
+          "Comptage quadratique par ligne ; accepte aussi des écritures non décimales."
+        ]
+      },
+      "difficulty_reason": "Valeur non nulle préenregistrée dans public.json, conservée avant lecture des solutions.",
+      "evaluation_overhead": {
+        "wall_seconds": 137,
+        "total_tokens": 459581,
+        "cost_usd": 0.21298
+      }
     }
   ]
 }

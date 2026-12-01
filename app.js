@@ -52,7 +52,8 @@ fetch('./data/public.json').then(r => { if (!r.ok) throw Error(r.status); return
   if (days.length) el('rows').innerHTML = days.flatMap(d => ['roster','direct'].map(arm => {
     const m=d[arm] || {};
     const aoc = m.aoc_validated_parts == null ? '—' : `${m.aoc_validated_parts}/${m.aoc_expected_parts || 2}`;
-    return `<tr><td><a href="https://adventofcode.com/2026/day/${d.day}">J${d.day} ↗</a></td><td>${d.difficulty ?? '—'}/5</td><td><span class="tag ${arm}">${arm === 'roster' ? 'Roster' : 'Direct'}</span></td><td>${val(m.wall_seconds,' s')}</td><td>${val(m.total_tokens)}</td><td>${money(m.cost_usd)}</td><td>${aoc}</td><td>${escapeHtml(m.quality || 'En attente')}</td><td>${escapeHtml(m.sarek || '—')}</td></tr>`;
+    const defects = m.defects?.length ? `<details><summary>${m.defects.length} limite(s)</summary><ul>${m.defects.map(x => `<li>${escapeHtml(x)}</li>`).join('')}</ul></details>` : '';
+    return `<tr><td><a href="https://adventofcode.com/2026/day/${d.day}">J${d.day} ↗</a></td><td>${d.difficulty ?? '—'}/5</td><td><span class="tag ${arm}">${arm === 'roster' ? 'Roster' : 'Direct'}</span></td><td>${val(m.wall_seconds,' s')}</td><td>${val(m.total_tokens)}</td><td>${money(m.cost_usd)}</td><td>${aoc}</td><td>${escapeHtml(m.quality || 'En attente')}${defects}</td><td>${escapeHtml(m.sarek || '—')}</td></tr>`;
   })).join('');
   chart(days, el('metric').value);
   el('metric').addEventListener('change', () => chart(days, el('metric').value));
