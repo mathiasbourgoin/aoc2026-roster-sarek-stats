@@ -12,7 +12,7 @@ Roster améliore-t-il la qualité des solutions Sarek assez pour amortir son co�
 - Chaque agent traite les parties disponibles au lancement. Si la partie 2 est verrouillée, la même nouvelle session par bras est lancée après déverrouillage; son coût s'ajoute au jour.
 - L'usage de Sarek porte sur le calcul substantiel. Lecture d'entrée et affichage peuvent rester sur l'hôte. Relever les calculs déplacés dans un kernel, le backend et les transferts. Un kernel décoratif ne compte pas comme usage réel.
 - Roster suit ses phases et produit ses artefacts dans son bras. Le bras direct est libre de ses méthodes de développement, sans lire ou invoquer Roster.
-- Les validations humaines exigées par Roster sont présentées avec leur contenu concret. Le temps d'attente de l'humain est relevé séparément et exclu du temps actif; le temps mur complet le montre explicitement.
+- Pour ce banc d'essai, le propriétaire a autorisé l'orchestrateur à répondre aux questions de Roster à sa place afin de garder le parcours autonome. Chaque réponse et validation porte la mention `proxy` avec sa justification; elle ne prétend pas être une réponse personnelle du propriétaire. Cette dérogation est un paramètre explicite du bras Roster.
 
 ## Mesures brutes
 

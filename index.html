@@ -21,8 +21,12 @@
       <article><span>Écart cumulé de coût</span><strong id="cost-delta">—</strong><small>Roster − direct</small></article>
     </section>
     <section class="panel">
-      <div class="section-head"><div><p class="eyebrow">ÉVOLUTION</p><h2>Coût cumulé</h2></div><div class="legend"><span class="swatch roster"></span>Roster <span class="swatch direct"></span>Direct</div></div>
-      <div id="chart" class="chart" role="img" aria-label="Coût cumulé par jour"></div>
+      <div class="section-head"><div><p class="eyebrow">ÉVOLUTION</p><h2>Cumul depuis le jour 1</h2></div><div class="chart-controls"><label for="metric">Mesure</label><select id="metric"><option value="cost_usd">Coût estimé ($)</option><option value="wall_seconds">Temps (s)</option><option value="total_tokens">Tokens</option></select><div class="legend"><span class="swatch roster"></span>Roster <span class="swatch direct"></span>Direct</div></div></div>
+      <div id="chart" class="chart" role="img" aria-label="Mesure cumulée par jour"></div>
+    </section>
+    <section class="panel">
+      <div class="section-head"><div><p class="eyebrow">DIFFICULTÉ</p><h2>Temps selon la difficulté</h2></div><span>Échelle 1–5, identique pour les deux bras</span></div>
+      <div id="difficulty-chart" class="chart" role="img" aria-label="Temps d'exécution par difficulté"></div>
     </section>
     <section class="panel">
       <div class="section-head"><div><p class="eyebrow">DÉTAIL</p><h2>Comparaison jour par jour</h2></div><span id="updated"></span></div>
