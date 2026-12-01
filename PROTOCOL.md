@@ -7,11 +7,12 @@ Roster améliore-t-il la qualité des solutions Sarek assez pour amortir son co�
 ## Appariement et indépendance
 
 - Deux sessions **neuves** par jour, même modèle et même version de Sarek, même machine, même plafond de temps et même énoncé officiel. Un seul facteur assigné : Roster activé ou interdit.
-- Contextes, répertoires de travail et historiques distincts. Aucune conversation, lecture de la solution sœur ni réutilisation d'agent d'un jour à l'autre. Les agents peuvent lire les documentations de Roster et Sarek et le même énoncé officiel.
+- Contextes, répertoires de travail et historiques distincts. Aucune conversation **entre les bras**, lecture de la solution sœur ni réutilisation d'agent d'un jour à l'autre. Les sous-agents internes prévus par Roster restent autorisés dans son seul bras. Les agents peuvent lire les documentations de Roster et Sarek et le même énoncé officiel.
 - Ordre de lancement alterné selon la parité du jour. Le temps mur peut être affecté par la charge machine; relever la charge et préférer le temps actif quand disponible.
 - Chaque agent traite les parties disponibles au lancement. Si la partie 2 est verrouillée, la même nouvelle session par bras est lancée après déverrouillage; son coût s'ajoute au jour.
 - L'usage de Sarek porte sur le calcul substantiel. Lecture d'entrée et affichage peuvent rester sur l'hôte. Relever les calculs déplacés dans un kernel, le backend et les transferts. Un kernel décoratif ne compte pas comme usage réel.
 - Roster suit ses phases et produit ses artefacts dans son bras. Le bras direct est libre de ses méthodes de développement, sans lire ou invoquer Roster.
+- Les validations humaines exigées par Roster sont présentées avec leur contenu concret. Le temps d'attente de l'humain est relevé séparément et exclu du temps actif; le temps mur complet le montre explicitement.
 
 ## Mesures brutes
 
