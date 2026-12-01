@@ -6,15 +6,15 @@
       "day": 1,
       "difficulty": 1,
       "roster": {
-        "wall_seconds": 1907,
-        "input_tokens": 20188460,
-        "cached_input_tokens": 20008960,
-        "output_tokens": 59599,
-        "total_tokens": 20248059,
-        "cost_usd": 4.956782,
+        "wall_seconds": 2196,
+        "input_tokens": 20562424,
+        "cached_input_tokens": 20370048,
+        "output_tokens": 64800,
+        "total_tokens": 20627224,
+        "cost_usd": 5.106762,
         "cost_status": "estimé",
         "model": "gpt-6-sol",
-        "tool_calls": 193,
+        "tool_calls": 206,
         "quality": "Correcte ; GO final",
         "sarek": "Kernel de fréquences exécuté sur Native CPU",
         "aoc_validated_parts": 2,
@@ -27,18 +27,19 @@
         "defects": [
           "Départage des égalités non défini par l’énoncé.",
           "IDs limités aux entiers signés de 32 bits."
-        ]
+        ],
+        "agent_verified_parts": 2
       },
       "direct": {
-        "wall_seconds": 364,
-        "input_tokens": 1563494,
-        "cached_input_tokens": 1515008,
-        "output_tokens": 15352,
-        "total_tokens": 1578846,
-        "cost_usd": 0.553494,
+        "wall_seconds": 423,
+        "input_tokens": 1744804,
+        "cached_input_tokens": 1691520,
+        "output_tokens": 17537,
+        "total_tokens": 1762341,
+        "cost_usd": 0.620242,
         "cost_status": "estimé",
         "model": "gpt-6-sol",
-        "tool_calls": 48,
+        "tool_calls": 57,
         "quality": "Correcte ; GO final",
         "sarek": "Kernel de fréquences exécuté sur Native CPU",
         "aoc_validated_parts": 2,
@@ -52,7 +53,8 @@
           "Départage des égalités non défini par l’énoncé.",
           "IDs limités aux entiers signés de 32 bits.",
           "Comptage quadratique par ligne ; accepte aussi des écritures non décimales."
-        ]
+        ],
+        "agent_verified_parts": 2
       },
       "difficulty_reason": "Valeur non nulle préenregistrée dans public.json, conservée avant lecture des solutions.",
       "evaluation_overhead": {
