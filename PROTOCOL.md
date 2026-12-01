@@ -16,7 +16,7 @@ Roster améliore-t-il la qualité des solutions Sarek assez pour amortir son co�
 
 ## Mesures brutes
 
-Pour chaque session : horodatage début/fin UTC; temps mur en secondes; `input_tokens`, `cached_input_tokens`, `output_tokens` rapportés par le runtime; modèle et tarif daté; coût USD estimé; nombre d'appels/outils; versions Git de Roster/Sarek; backend Sarek et matériel; statut de compilation; statut des tests; réponse sur entrée personnelle si disponible; commits; nombre de lignes source et de tests; révisions et défauts constatés. Les traces JSONL sont privées et ignorées par Git. Une absence de données est `null`, jamais zéro.
+Pour chaque session : horodatage début/fin UTC; temps mur **de l'agent** en secondes; `input_tokens`, `cached_input_tokens`, `output_tokens` rapportés par le runtime; modèle et tarif daté; coût USD estimé; nombre d'appels/outils; versions Git de Roster/Sarek; backend Sarek et matériel; statut de compilation; statut des tests; réponse sur entrée personnelle si disponible; commits; nombre de lignes source et de tests; révisions et défauts constatés. Le temps d'exécution de la solution sur un jeu synthétique identique peut être relevé séparément; il ne remplace jamais le temps agent. Les traces JSONL sont privées et ignorées par Git. Une absence de données est `null`, jamais zéro.
 
 Calcul coût : `(input_tokens - cached_input_tokens) × prix_entrée + cached_input_tokens × prix_cache + output_tokens × prix_sortie`, par million de tokens. Archiver la source tarifaire et sa date; afficher séparément le coût des outils externes ou de machine si connu. Le coût total inclut toutes les sessions d'un bras, notamment les phases Roster et les corrections.
 

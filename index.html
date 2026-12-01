@@ -16,7 +16,7 @@
     </header>
     <section class="cards" aria-label="Synthèse">
       <article><span>Jours comparés</span><strong id="days-count">—</strong></article>
-      <article><span>Écart cumulé de temps</span><strong id="time-delta">—</strong><small>Roster − direct</small></article>
+      <article><span>Écart cumulé de temps agent</span><strong id="time-delta">—</strong><small>Roster − direct</small></article>
       <article><span>Écart cumulé de tokens</span><strong id="token-delta">—</strong><small>Roster − direct</small></article>
       <article><span>Écart cumulé de coût</span><strong id="cost-delta">—</strong><small>Roster − direct</small></article>
     </section>
@@ -25,14 +25,14 @@
       <div id="chart" class="chart" role="img" aria-label="Mesure cumulée par jour"></div>
     </section>
     <section class="panel">
-      <div class="section-head"><div><p class="eyebrow">DIFFICULTÉ</p><h2>Temps selon la difficulté</h2></div><span>Échelle 1–5, identique pour les deux bras</span></div>
+      <div class="section-head"><div><p class="eyebrow">DIFFICULTÉ</p><h2>Temps agent selon la difficulté</h2></div><span>Échelle 1–5, identique pour les deux bras</span></div>
       <div id="difficulty-chart" class="chart" role="img" aria-label="Temps d'exécution par difficulté"></div>
     </section>
     <section class="panel">
       <div class="section-head"><div><p class="eyebrow">DÉTAIL</p><h2>Comparaison jour par jour</h2></div><span id="updated"></span></div>
       <div class="table-wrap"><table><thead><tr><th>Jour</th><th>Difficulté</th><th>Bras</th><th>Temps</th><th>Tokens</th><th>Coût</th><th>Qualité</th><th>Sarek</th></tr></thead><tbody id="rows"><tr><td colspan="8">Mesures en préparation.</td></tr></tbody></table></div>
     </section>
-    <footer>Les coûts estimés dépendent des tarifs du modèle et du cache. Les entrées personnelles et les traces brutes ne sont jamais publiées. <a href="https://adventofcode.com/about">À propos d’Advent of Code ↗</a></footer>
+    <footer>Les coûts sont des équivalents API estimés selon les <a href="https://developers.openai.com/api/docs/models/gpt-6-sol">tarifs GPT-6 Sol ↗</a>, pas une facture Codex. Les entrées personnelles et les traces brutes ne sont jamais publiées. <a href="https://adventofcode.com/about">À propos d’Advent of Code ↗</a></footer>
   </main>
   <script src="app.js"></script>
 </body>
