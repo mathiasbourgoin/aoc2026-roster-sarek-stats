@@ -1,5 +1,7 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-01",
-  "days": []
+  "days": [
+    {"day": 1, "difficulty": 1, "roster": null, "direct": null}
+  ]
 }
