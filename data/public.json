@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "days": [
     {
       "day": 1,
@@ -61,6 +61,67 @@
         "wall_seconds": 137,
         "total_tokens": 459581,
         "cost_usd": 0.21298
+      }
+    },
+    {
+      "day": 2,
+      "difficulty": 2,
+      "roster": {
+        "wall_seconds": 1202,
+        "input_tokens": 9007285,
+        "cached_input_tokens": 8876544,
+        "output_tokens": 35790,
+        "total_tokens": 9043075,
+        "cost_usd": 2.394691,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 109,
+        "quality": "Correct ; GO AoC",
+        "sarek": "Noyau substantiel, backend Native CPU",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 2,
+        "aoc_go": true,
+        "defects": [
+          "Débordement int32 possible sur une entrée extrême.",
+          "Étape 1 vérifiée par les traces, sans reconstruction historique."
+        ],
+        "build": "pass",
+        "public_example": "pass",
+        "synthetic_cases": "pass",
+        "aoc_validation": "pass"
+      },
+      "direct": {
+        "wall_seconds": 294,
+        "input_tokens": 1230590,
+        "cached_input_tokens": 1152000,
+        "output_tokens": 11326,
+        "total_tokens": 1241916,
+        "cost_usd": 0.50084,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 42,
+        "quality": "Correct ; GO AoC",
+        "sarek": "Noyau substantiel, backend Native CPU",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 2,
+        "aoc_go": true,
+        "defects": [
+          "Débordement int32 possible sur une entrée extrême.",
+          "Accepte plusieurs retours de ligne terminaux ; test de symbole invalide absent.",
+          "Étape 1 vérifiée par les traces, sans reconstruction historique."
+        ],
+        "build": "pass",
+        "public_example": "pass",
+        "synthetic_cases": "pass",
+        "aoc_validation": "pass"
+      },
+      "difficulty_reason": "Valeur absente de public.json ; difficulté fixée avant lecture des solutions. Parcours linéaire et six choix possibles par mouvement.",
+      "evaluation_overhead": {
+        "wall_seconds": 116,
+        "total_tokens": 494735,
+        "cost_usd": 0.224459
       }
     }
   ]
