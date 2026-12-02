@@ -40,3 +40,7 @@ Publier par jour les différences appariées `Roster - direct` pour temps, token
 ## Confidentialité et intégrité
 
 Ne pas commiter les entrées, cookies, jetons, énoncés, traces privées ou prompts contenant des données personnelles. Le dépôt GitHub est privé; GitHub Pages reste une publication accessible au public. `data/public.json` est l'unique source de mesures du site. Toute valeur est accompagnée d'un statut (`mesuré`, `estimé`, `indisponible`).
+
+## Amendement du 2 décembre : GPU AMD autorisé
+
+À la demande du propriétaire après la clôture du jour 2, les deux bras disposent à partir du jour 3 du même accès au GPU dédié AMD Radeon RX 7900 XTX. Un précontrôle commun exécute un kernel Sarek sur HIP et note le résultat hors Git. Les agents peuvent choisir HIP sur ce périphérique lorsque le calcul s'y prête et doivent comparer le résultat à une référence CPU. Un repli Native CPU reste possible avec motif documenté. L'évaluateur relève le backend réellement exécuté; l'usage de HIP n'est pas déduit d'une simple dépendance Dune. Les résultats des jours 1 et 2 restent figés sur Native CPU. Cet amendement change le protocole à compter du jour 3 et doit être pris en compte dans l'interprétation de la tendance.
