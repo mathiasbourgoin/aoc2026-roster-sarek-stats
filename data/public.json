@@ -123,6 +123,66 @@
         "total_tokens": 494735,
         "cost_usd": 0.224459
       }
+    },
+    {
+      "day": 3,
+      "difficulty": 3,
+      "roster": {
+        "wall_seconds": 3172,
+        "input_tokens": 21929708,
+        "cached_input_tokens": 21697280,
+        "output_tokens": 47520,
+        "total_tokens": 21977228,
+        "cost_usd": 5.279512,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 224,
+        "quality": "Correct ; GO AoC",
+        "sarek": "Noyaux exécutés sur HIP RX 7900 XTX",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 2,
+        "aoc_go": true,
+        "defects": [
+          "Coût mémoire quadratique à l’étape 2 ; rejet des cartes dépassant la limite de candidats int32."
+        ],
+        "build": "pass",
+        "public_example": "pass",
+        "synthetic_cases": "pass",
+        "aoc_validation": "pass"
+      },
+      "direct": {
+        "wall_seconds": 266,
+        "input_tokens": 630055,
+        "cached_input_tokens": 577664,
+        "output_tokens": 11677,
+        "total_tokens": 641732,
+        "cost_usd": 0.337085,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 28,
+        "quality": "Correct ; GO AoC",
+        "sarek": "Noyau exécuté sur HIP RX 7900 XTX",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 2,
+        "aoc_go": true,
+        "defects": [
+          "Le parseur supprime les lignes vides internes.",
+          "Une erreur d’initialisation HIP ne déclenche pas le repli CPU.",
+          "L’exécutable historique de l’étape 1 n’était pas disponible pour une nouvelle exécution."
+        ],
+        "build": "pass",
+        "public_example": "pass",
+        "synthetic_cases": "pass",
+        "aoc_validation": "pass"
+      },
+      "difficulty_reason": "Fixée avant lecture des solutions : l’étape 2 exige de compter les carrés tournés sans doublons.",
+      "evaluation_overhead": {
+        "wall_seconds": 161,
+        "total_tokens": 764891,
+        "cost_usd": 0.343931
+      }
     }
   ]
 }
