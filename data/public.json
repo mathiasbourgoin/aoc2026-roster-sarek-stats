@@ -183,6 +183,68 @@
         "total_tokens": 764891,
         "cost_usd": 0.343931
       }
+    },
+    {
+      "day": 4,
+      "difficulty": 4,
+      "roster": {
+        "wall_seconds": 646,
+        "input_tokens": 3684204,
+        "cached_input_tokens": 3563136,
+        "output_tokens": 28996,
+        "total_tokens": 3713200,
+        "cost_usd": 1.244723,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 85,
+        "quality": "GO final ; réponses acceptées",
+        "sarek": "Kernel exécuté sur HIP / RX 7900 XTX",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 2,
+        "aoc_go": true,
+        "defects": [
+          "Rapport antérieur à l’acceptation AoC.",
+          "Lecture CRLF rejetée à l’étape 1.",
+          "Repli automatique sur panne HIP non éprouvé."
+        ],
+        "build": "pass",
+        "public_example": "pass",
+        "synthetic_cases": "pass",
+        "aoc_validation": "pass"
+      },
+      "direct": {
+        "wall_seconds": 353,
+        "input_tokens": 1174488,
+        "cached_input_tokens": 1113344,
+        "output_tokens": 16142,
+        "total_tokens": 1190630,
+        "cost_usd": 0.506377,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 53,
+        "quality": "GO final ; exemple complet limité",
+        "sarek": "Kernel exécuté sur HIP / RX 7900 XTX",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 2,
+        "aoc_go": true,
+        "defects": [
+          "L’étape 1 refuse le premier code de l’exemple officiel, long de 10 caractères : limite de 8.",
+          "Aucun repli CPU si HIP échoue.",
+          "Rapport antérieur à l’acceptation AoC."
+        ],
+        "build": "pass",
+        "public_example": "unavailable",
+        "synthetic_cases": "pass",
+        "aoc_validation": "pass"
+      },
+      "difficulty_reason": "Fixée avant lecture des solutions : recherche d’une période minimale compatible sur une chaîne de 20 000 caractères.",
+      "evaluation_overhead": {
+        "wall_seconds": 153,
+        "total_tokens": 734739,
+        "cost_usd": 0.295726
+      }
     }
   ]
 }
