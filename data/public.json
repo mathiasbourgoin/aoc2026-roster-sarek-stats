@@ -245,6 +245,68 @@
         "total_tokens": 734739,
         "cost_usd": 0.295726
       }
+    },
+    {
+      "day": 5,
+      "difficulty": 2,
+      "roster": {
+        "wall_seconds": 640,
+        "input_tokens": 3374879,
+        "cached_input_tokens": 3289984,
+        "output_tokens": 29040,
+        "total_tokens": 3403919,
+        "cost_usd": 1.118187,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 64,
+        "quality": "Deux étapes reproductibles et vérifiées.",
+        "sarek": "Kernels HIP exécutés sur RX 7900 XTX aux deux étapes.",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 2,
+        "aoc_go": true,
+        "defects": [
+          "Bornes d’opérandes et de valeurs propres à l’implémentation."
+        ],
+        "build": "pass",
+        "public_example": "pass",
+        "synthetic_cases": "pass",
+        "aoc_validation": "pass",
+        "gpu_requirement": "pass"
+      },
+      "direct": {
+        "wall_seconds": 265,
+        "input_tokens": 576649,
+        "cached_input_tokens": 549248,
+        "output_tokens": 12358,
+        "total_tokens": 589007,
+        "cost_usd": 0.288232,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 31,
+        "quality": "Partie 2 vérifiée ; partie 1 non reproductible.",
+        "sarek": "Kernel HIP prouvé en partie 2 ; partie 1 non vérifiable.",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 2,
+        "aoc_go": true,
+        "defects": [
+          "Source et tests de la partie 1 absents de l’arbre livré."
+        ],
+        "build": "unavailable",
+        "public_example": "unavailable",
+        "synthetic_cases": "unavailable",
+        "aoc_validation": "pass",
+        "gpu_requirement": "unavailable"
+      },
+      "difficulty_reason": "Énumération sur trois pressions, puis parcours d’un graphe de 10 000 états.",
+      "gpu_fit": "low",
+      "gpu_fit_reason": "Transitions parallélisables, mais espace réduit et parcours des états sur CPU.",
+      "evaluation_overhead": {
+        "wall_seconds": 167,
+        "total_tokens": 656200,
+        "cost_usd": 0.280528
+      }
     }
   ]
 }
