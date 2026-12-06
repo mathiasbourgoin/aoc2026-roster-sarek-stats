@@ -307,6 +307,70 @@
         "total_tokens": 656200,
         "cost_usd": 0.280528
       }
+    },
+    {
+      "day": 6,
+      "difficulty": 3,
+      "roster": {
+        "wall_seconds": 2641,
+        "input_tokens": 16757896,
+        "cached_input_tokens": 16609408,
+        "output_tokens": 59487,
+        "total_tokens": 16817383,
+        "cost_usd": 4.213728,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 193,
+        "quality": "Deux étapes reproductibles ; GO AoC.",
+        "sarek": "Kernel substantiel exécuté sur HIP / RX 7900 XTX.",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 2,
+        "aoc_go": true,
+        "defects": [
+          "La validation de forme de l’étape 1 ne démontre pas à elle seule un plongement complet de grille.",
+          "Aucun test ne force une panne HIP."
+        ],
+        "build": "pass",
+        "public_example": "pass",
+        "synthetic_cases": "pass",
+        "aoc_validation": "pass",
+        "gpu_requirement": "pass"
+      },
+      "direct": {
+        "wall_seconds": 440,
+        "input_tokens": 1195771,
+        "cached_input_tokens": 1127040,
+        "output_tokens": 19957,
+        "total_tokens": 1215728,
+        "cost_usd": 0.56244,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 50,
+        "quality": "Réponses acceptées ; étape 1 livrée non reproductible.",
+        "sarek": "HIP prouvé à l’étape 2 ; étape 1 vérifiée seulement par harnais temporaire.",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 2,
+        "aoc_go": true,
+        "defects": [
+          "La source livrée n’expose plus la commande ni le calcul final de l’étape 1.",
+          "Aucun repli CPU si HIP échoue à l’étape 2."
+        ],
+        "build": "unavailable",
+        "public_example": "unavailable",
+        "synthetic_cases": "unavailable",
+        "aoc_validation": "pass",
+        "gpu_requirement": "unavailable"
+      },
+      "difficulty_reason": "Fixée avant lecture des solutions : parcours du graphe, reconstruction de la grille et orientation par trois points.",
+      "gpu_fit": "low",
+      "gpu_fit_reason": "Les distances se parallélisent, mais la petite grille exige des passes dépendantes ; quatre BFS CPU suffisent.",
+      "evaluation_overhead": {
+        "wall_seconds": 291,
+        "total_tokens": 1195893,
+        "cost_usd": 0.471589
+      }
     }
   ]
 }
