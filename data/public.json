@@ -435,6 +435,78 @@
         "total_tokens": 933989,
         "cost_usd": 0.39118
       }
+    },
+    {
+      "day": 8,
+      "difficulty": 3,
+      "roster": {
+        "wall_seconds": 1198,
+        "input_tokens": 7055013,
+        "cached_input_tokens": 6913920,
+        "output_tokens": 37023,
+        "total_tokens": 7092036,
+        "cost_usd": 2.0352,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 115,
+        "quality": "GO AoC ; partie 1 non reproductible depuis la source livrée.",
+        "sarek": "Kernel substantiel exécuté sur HIP / RX 7900 XTX.",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 2,
+        "aoc_go": true,
+        "defects": [
+          "Source historique de partie 1 absente ; les essais sur copie adaptée ne la remplacent pas.",
+          "Aucun repli CPU si HIP échoue.",
+          "Bornes GPU 32 bits adaptées aux cas vérifiés, sans garantie pour des départs arbitraires."
+        ],
+        "build": "unavailable",
+        "public_example": "unavailable",
+        "synthetic_cases": "unavailable",
+        "aoc_validation": "pass",
+        "gpu_requirement": "pass"
+      },
+      "direct": {
+        "wall_seconds": 452,
+        "input_tokens": 1935748,
+        "cached_input_tokens": 1872384,
+        "output_tokens": 18805,
+        "total_tokens": 1954553,
+        "cost_usd": 0.689255,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 65,
+        "quality": "GO AoC ; partie 1 non reproductible depuis la source livrée.",
+        "sarek": "Kernel substantiel exécuté sur HIP / RX 7900 XTX.",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 2,
+        "aoc_go": true,
+        "defects": [
+          "Source historique de partie 1 absente ; les essais sur copie adaptée ne la remplacent pas.",
+          "Aucun repli CPU si HIP échoue.",
+          "Paramètres d’entrée peu validés ; réponse écrite sans retour de ligne."
+        ],
+        "build": "unavailable",
+        "public_example": "unavailable",
+        "synthetic_cases": "unavailable",
+        "aoc_validation": "pass",
+        "gpu_requirement": "pass"
+      },
+      "difficulty_reason": "Valeur fixée avant lecture des solutions : inversion des longueurs de blocs et gestion des bornes à très grand indice.",
+      "gpu_fit": "low",
+      "gpu_fit_reason": "Les lettres sont indépendantes, mais peu nombreuses ; chaque remontée d’indice est séquentielle.",
+      "evaluation_overhead": {
+        "wall_seconds": 255,
+        "total_tokens": 994040,
+        "cost_usd": 0.385008
+      },
+      "rescue_overhead": {
+        "wall_seconds": 207,
+        "total_tokens": 579166,
+        "cost_usd": 0.252593,
+        "status": "tenté, vérification indépendante en attente"
+      }
     }
   ]
 }
