@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "days": [
     {
       "day": 1,
@@ -370,6 +370,70 @@
         "wall_seconds": 291,
         "total_tokens": 1195893,
         "cost_usd": 0.471589
+      }
+    },
+    {
+      "day": 7,
+      "difficulty": 2,
+      "roster": {
+        "wall_seconds": 2758,
+        "input_tokens": 38342592,
+        "cached_input_tokens": 38080896,
+        "output_tokens": 105110,
+        "total_tokens": 38447702,
+        "cost_usd": 9.190671,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 282,
+        "quality": "GO AoC ; tests reproduits.",
+        "sarek": "Kernel exécuté sur HIP / RX 7900 XTX.",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 2,
+        "aoc_go": true,
+        "defects": [
+          "Le codage HIP rejette un milieu qui réutilise un nom dans la même instruction."
+        ],
+        "build": "pass",
+        "public_example": "pass",
+        "synthetic_cases": "pass",
+        "aoc_validation": "pass",
+        "gpu_requirement": "pass"
+      },
+      "direct": {
+        "wall_seconds": 563,
+        "input_tokens": 1315326,
+        "cached_input_tokens": 1267328,
+        "output_tokens": 27794,
+        "total_tokens": 1343120,
+        "cost_usd": 0.627402,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 55,
+        "quality": "GO AoC ; précision limitée.",
+        "sarek": "Kernel exécuté sur HIP / RX 7900 XTX.",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 2,
+        "aoc_go": true,
+        "defects": [
+          "Échec sur une entrée valide avec 13 milieux successifs : échelle fixe 4096 insuffisante.",
+          "La CLI livrée ne permet plus de recalculer la réponse privée de la partie 1.",
+          "Aucun repli CPU en cas de panne HIP."
+        ],
+        "build": "pass",
+        "public_example": "pass",
+        "synthetic_cases": "fail",
+        "aoc_validation": "pass",
+        "gpu_requirement": "pass"
+      },
+      "difficulty_reason": "Fixée avant lecture des solutions : graphe de dépendances et équations linéaires exactes.",
+      "gpu_fit": "low",
+      "gpu_fit_reason": "Calcul parallèle possible par vagues, mais dépendances et transferts limitent son intérêt.",
+      "evaluation_overhead": {
+        "wall_seconds": 223,
+        "total_tokens": 933989,
+        "cost_usd": 0.39118
       }
     }
   ]
