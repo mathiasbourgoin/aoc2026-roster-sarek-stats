@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "days": [
     {
       "day": 1,
@@ -506,6 +506,71 @@
         "total_tokens": 579166,
         "cost_usd": 0.252593,
         "status": "tenté, vérification indépendante en attente"
+      }
+    },
+    {
+      "day": 9,
+      "difficulty": 5,
+      "roster": {
+        "wall_seconds": 1044,
+        "input_tokens": 7211746,
+        "cached_input_tokens": 7077504,
+        "output_tokens": 35420,
+        "total_tokens": 7247166,
+        "cost_usd": 2.038185,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 107,
+        "quality": "GO AoC pour les deux étapes.",
+        "sarek": "Kernels substantiels exécutés sur HIP, RX 7900 XTX.",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 2,
+        "aoc_go": true,
+        "defects": [
+          "La propagation ne résout pas nécessairement toute grille valide ambiguë.",
+          "Les transferts rapportés sont des charges utiles logiques, pas des mesures du bus."
+        ],
+        "build": "pass",
+        "public_example": "pass",
+        "synthetic_cases": "pass",
+        "aoc_validation": "pass",
+        "gpu_requirement": "pass"
+      },
+      "direct": {
+        "wall_seconds": 481,
+        "input_tokens": 1634777,
+        "cached_input_tokens": 1575552,
+        "output_tokens": 21693,
+        "total_tokens": 1656470,
+        "cost_usd": 0.65049,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 58,
+        "quality": "GO AoC pour les deux étapes.",
+        "sarek": "Propagation substantielle exécutée sur HIP, RX 7900 XTX.",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 2,
+        "aoc_go": true,
+        "defects": [
+          "La règle globale de sous-cycle s’exécute sur CPU.",
+          "Le solveur ne résout pas nécessairement toute grille valide ambiguë.",
+          "Les tests sont intégrés à l’exécutable; dune runtest seul ne les exerce pas."
+        ],
+        "build": "pass",
+        "public_example": "pass",
+        "synthetic_cases": "pass",
+        "aoc_validation": "pass",
+        "gpu_requirement": "pass"
+      },
+      "difficulty_reason": "La seconde étape impose un cycle unique, contrainte globale potentiellement combinatoire.",
+      "gpu_fit": "low",
+      "gpu_fit_reason": "La propagation locale se parallélise, mais la convergence et le cycle unique exigent une coordination globale.",
+      "evaluation_overhead": {
+        "wall_seconds": 172,
+        "total_tokens": 877594,
+        "cost_usd": 0.342881
       }
     }
   ]
