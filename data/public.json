@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "days": [
     {
       "day": 1,
@@ -571,6 +571,75 @@
         "wall_seconds": 172,
         "total_tokens": 877594,
         "cost_usd": 0.342881
+      }
+    },
+    {
+      "day": 10,
+      "difficulty": 5,
+      "roster": {
+        "wall_seconds": 1247,
+        "input_tokens": 8106812,
+        "cached_input_tokens": 7976832,
+        "output_tokens": 42727,
+        "total_tokens": 8149539,
+        "cost_usd": 2.282596,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 118,
+        "quality": "GO AoC ; portée limitée aux composantes isolées.",
+        "sarek": "Kernels substantiels exécutés sur HIP, RX 7900 XTX.",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 2,
+        "aoc_go": true,
+        "defects": [
+          "Rejette aux deux étapes un cas valide avec deux robots et deux abris dans une même composante."
+        ],
+        "build": "pass",
+        "public_example": "pass",
+        "synthetic_cases": "fail",
+        "aoc_validation": "pass",
+        "gpu_requirement": "pass"
+      },
+      "direct": {
+        "wall_seconds": 815,
+        "input_tokens": 2470683,
+        "cached_input_tokens": 2368256,
+        "output_tokens": 25820,
+        "total_tokens": 2496503,
+        "cost_usd": 0.936705,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 66,
+        "quality": "GO AoC ; étape 2 limitée aux composantes isolées.",
+        "sarek": "Kernels de distances exécutés sur HIP, RX 7900 XTX.",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 2,
+        "aoc_go": true,
+        "defects": [
+          "L’étape 2 rejette un cas valide avec deux robots et deux abris dans une même composante.",
+          "L’affectation de l’étape 1 utilise un tableau de taille exponentielle en nombre de robots."
+        ],
+        "build": "pass",
+        "public_example": "pass",
+        "synthetic_cases": "fail",
+        "aoc_validation": "pass",
+        "gpu_requirement": "pass"
+      },
+      "difficulty_reason": "Fixée avant lecture des solutions : affectation minimale, puis recherche exacte dans les états synchrones de plusieurs robots.",
+      "gpu_fit": "medium",
+      "gpu_fit_reason": "Transitions parallélisables, mais déduplication et progression des fronts de recherche coordonnées.",
+      "evaluation_overhead": {
+        "wall_seconds": 335,
+        "total_tokens": 2471251,
+        "cost_usd": 0.711718
+      },
+      "rescue_overhead": {
+        "wall_seconds": 484,
+        "total_tokens": 1404382,
+        "cost_usd": 0.479468,
+        "status": "tenté, vérification indépendante en attente"
       }
     }
   ]
