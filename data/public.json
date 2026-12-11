@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "days": [
     {
       "day": 1,
@@ -640,6 +640,70 @@
         "total_tokens": 1404382,
         "cost_usd": 0.479468,
         "status": "tenté, vérification indépendante en attente"
+      }
+    },
+    {
+      "day": 11,
+      "difficulty": 4,
+      "roster": {
+        "wall_seconds": 434,
+        "input_tokens": 1895907,
+        "cached_input_tokens": 1791616,
+        "output_tokens": 19747,
+        "total_tokens": 1915654,
+        "cost_usd": 0.764375,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 53,
+        "quality": "GO final; deux étapes acceptées.",
+        "sarek": "Kernel Sarek exécuté sur HIP, RX 7900 XTX.",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 2,
+        "aoc_go": true,
+        "defects": [
+          "Arithmétique limitée aux entiers signés de 64 bits.",
+          "Partie 1 : un seul work item actif."
+        ],
+        "build": "pass",
+        "public_example": "pass",
+        "synthetic_cases": "pass",
+        "aoc_validation": "pass",
+        "gpu_requirement": "pass"
+      },
+      "direct": {
+        "wall_seconds": 239,
+        "input_tokens": 745878,
+        "cached_input_tokens": 707456,
+        "output_tokens": 9716,
+        "total_tokens": 755594,
+        "cost_usd": 0.315495,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 28,
+        "quality": "GO final; deux étapes acceptées.",
+        "sarek": "Kernels Sarek exécutés sur HIP, RX 7900 XTX.",
+        "aoc_validated_parts": 2,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 2,
+        "aoc_go": true,
+        "defects": [
+          "Arithmétique limitée aux entiers signés de 64 bits.",
+          "Partie 2 : comptage exhaustif sur CPU; vérification GPU par sondes."
+        ],
+        "build": "pass",
+        "public_example": "pass",
+        "synthetic_cases": "pass",
+        "aoc_validation": "pass",
+        "gpu_requirement": "pass"
+      },
+      "difficulty_reason": "Inversion exacte de transformations affines conditionnelles sur des entiers non bornés; valeur fixée avant lecture des solutions.",
+      "gpu_fit": "low",
+      "gpu_fit_reason": "Exécution séquentielle des instructions; parallélisme possible sur les intervalles, avec branches, fusions et transferts.",
+      "evaluation_overhead": {
+        "wall_seconds": 124,
+        "total_tokens": 573836,
+        "cost_usd": 0.232357
       }
     }
   ]
