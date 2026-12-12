@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "days": [
     {
       "day": 1,
@@ -704,6 +704,44 @@
         "wall_seconds": 124,
         "total_tokens": 573836,
         "cost_usd": 0.232357
+      }
+    },
+    {
+      "day": 12,
+      "difficulty": null,
+      "roster": {
+        "wall_seconds": 984,
+        "input_tokens": 5119351,
+        "cached_input_tokens": 4972928,
+        "output_tokens": 34615,
+        "total_tokens": 5153966,
+        "cost_usd": 1.633582,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 102,
+        "quality": "En attente de revue",
+        "sarek": "À vérifier",
+        "aoc_validated_parts": 1,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 0,
+        "aoc_go": false
+      },
+      "direct": {
+        "wall_seconds": 653,
+        "input_tokens": 2214179,
+        "cached_input_tokens": 2116736,
+        "output_tokens": 30377,
+        "total_tokens": 2244556,
+        "cost_usd": 0.922003,
+        "cost_status": "estimé",
+        "model": "gpt-6-sol",
+        "tool_calls": 69,
+        "quality": "En attente de revue",
+        "sarek": "À vérifier",
+        "aoc_validated_parts": 1,
+        "aoc_expected_parts": 2,
+        "agent_verified_parts": 0,
+        "aoc_go": false
       }
     }
   ]
